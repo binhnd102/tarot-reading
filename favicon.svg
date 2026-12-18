@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Nền lá bài Tarot cổ điển 1909 -->
+  <rect x="10" y="3" width="44" height="58" rx="4" fill="#f5eedb" stroke="#181410" stroke-width="3.2"/>
+  <rect x="15" y="8" width="34" height="48" rx="1.5" fill="none" stroke="#181410" stroke-width="1.3"/>
+  <!-- Ngôi sao 8 cánh Mặt Trời màu vàng RWS -->
+  <g transform="translate(32, 32)">
+    <polygon points="0,-16 4,-4 16,0 4,4 0,16 -4,4 -16,0 -4,-4" fill="#edd55b" stroke="#181410" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="0,-10 7,-7 10,0 7,7 0,10 -7,7 -10,0 -7,-7" fill="none" stroke="#181410" stroke-width="1.1"/>
+    <circle r="3.4" fill="#b5382a" stroke="#181410" stroke-width="1.2"/>
+  </g>
+  <!-- Trăng khuyết nhỏ trên & dưới -->
+  <circle cx="32" cy="13" r="1.8" fill="#181410"/>
+  <circle cx="32" cy="51" r="1.8" fill="#181410"/>
+</svg>
